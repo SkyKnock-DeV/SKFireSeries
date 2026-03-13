@@ -1,0 +1,12 @@
+name: SKFireSeries
+version: 1.1
+main: saki4.skfireseries.SKFireSeries
+api-version: 1.16
+authors: [saki4]
+description: Система ежедневных огоньков с поддержкой TAB
+softdepend: [PlaceholderAPI]
+commands:
+  fire:
+    description: Основная команда управления огоньками
+    usage: /fire [info/resetall]
+    permission: fire.admin

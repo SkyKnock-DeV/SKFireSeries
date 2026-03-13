@@ -1,0 +1,30 @@
+# %strik% - Выводит какой ур. огонька
+# %strik_status% - Выводит какой огонёк у игрока серый/оранжевый
+# %strik_top1% - выводит 1 игрока у которого найбольше коло-во серий
+# %strik_name_strik_1% - так-же только ник!
+messages:
+  created: '&6Огонёк &8∫ &fВы &6создали огонёк! &6🔥'
+  continued: '&6Огонёк &8∫ &fВаш огонёк уже &6%streak% &6🔥'
+  lost: '&6Огонёк &8∫ &fВы потеряли огонёк! &7🔥'
+  reset-all: '&6Огонёк &8∫ &fБаза данных очищена.'
+rewards:
+  '5':
+    command: p give %player% 250
+    message: '&6Огонёк &8∫ &fНаграда за 5 дней!'
+  '10':
+    command: p give %player% 500
+    message: '&6Огонёк &8∫ &fНаграда за 10 дней!'
+  '15':
+    command: p give %player% 750
+    message: '&6Огонёк &8∫ &fНаграда за 15 дней!'
+  '20':
+    command: p give %player% 1000
+    message: '&6Огонёк &8∫ &fНаграда за 20 дней!'
+  '30':
+    command: p give %player% 750
+    message: '&6Огонёк &8∫ &fНаграда за 30 дней!'
+  '50':
+    command: p give %player% 1000
+    message: '&6Огонёк &8∫ &fНаграда за 50 дней!'
+
+players: {}
